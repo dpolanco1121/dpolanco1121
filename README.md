@@ -1,4 +1,4 @@
-<h1>Hi, I'm Josh, an <a href="https://linkedin.com/in/Josh">IT Specalist!
+<h1>Hi, I'm Daniel, an <a href="https://linkedin.com/in/Josh">IT Specalist!
 
 <h2>👨‍💻 Information Technology Projects:</h2>
 
