@@ -4,9 +4,9 @@
 
 - <b>Azure Compute and Networking (Performing Activities on the Network)</b>
 
-- <b>Active Directory, Group Policy, and Account Managment</b>
-  - [Configuring On-premises Active Directory within Azure VMs](https://github.com/dpolanco1121/configure-ad)
-  - [Network Security Groups (NSGs) and Inspecting Network Protocols](https://github.com/dpolanco1121/azure-network-protocols)
+- <b>Active Directory, Group Policy, and Account Managment in in AZURE</b>
+  - [Preparing Active Directory Infrastructure](https://github.com/dpolanco1121/configure-ad)
+  - [Deploying Active Directory](https://github.com/dpolanco1121/azure-network-protocols)
 
 <h2>🤳Connect with me:</h2>
 
