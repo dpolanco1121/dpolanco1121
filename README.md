@@ -5,9 +5,9 @@
 - <b>Azure Compute and Networking (Performing Activities on the Network)</b>
 
 - <b>Active Directory, Group Policy, and Account Managment in in AZURE</b>
-  - [Preparing Active Directory Infrastructure](https://github.com/dpolanco1121/configure-ad)
-  - [Deploying Active Directory](https://github.com/dpolanco1121/azure-network-protocols)
-
+  - [Preparing Active Directory Infrastructure](https://github.com/dpolanco1121/preparing-active-directory-infrastructure)
+  - [Deploying Active Directory](https://github.com/dpolanco1121/deploying-active-directory)
+  - {Creating Group Policy and Managing Account} https://github.com/dpolanco1121/creating-group-policy-and-managing-account). 
 <h2>🤳Connect with me:</h2>
 
 
