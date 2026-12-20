@@ -2,8 +2,6 @@
 
 <h2>👨‍💻 Information Technology Projects:</h2>
 
-- <b>Azure Compute and Networking (Performing Activities on the Network)</b>
-
 - <b>Active Directory, Group Policy, and Account Managment in in AZURE</b>
   - [Preparing Active Directory Infrastructure](https://github.com/dpolanco1121/preparing-active-directory-infrastructure)
 
