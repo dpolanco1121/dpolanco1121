@@ -2,8 +2,8 @@
 
 <h2>👨‍💻 Information Technology Projects:</h2>
 
-- <b>Active Directory Infrastructure, Group Policy, and Account Managment in AZURE</b>
-  - [Preparing Active Directory Infrastructure](https://github.com/dpolanco1121/preparing-active-directory-infrastructure)
+- <b> Creating an Active Directory Infrastructure in Azure</b>
+  - [Creating an Active Directory Infrastructure](https://github.com/dpolanco1121/preparing-active-directory-infrastructure)
 
 <h2>🤳Connect with me:</h2>
 
